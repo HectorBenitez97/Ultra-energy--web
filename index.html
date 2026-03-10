@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultra Energy | Soluciones en Generación de Energía</title>
+    <meta name="description" content="Venta, mantenimiento y reparación de grupos electrógenos con más de 40 años de trayectoria. En Ultra Energy, entendemos que la energía no puede detenerse.">
+    <!-- Google Fonts: Inter and Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Icons from Phosphor Icons (or similar modern icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-content">
+            <a href="#" class="logo-link">
+                <div class="logo">
+                    <!-- SVG Logo: Leaf with Lightning Bolt -->
+                    <svg viewBox="0 0 100 100" class="logo-svg" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#0052cc" />
+                                <stop offset="100%" stop-color="#4caf50" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Left leaf part (Blue) -->
+                        <path d="M50 10 C30 15, 15 35, 20 60 C25 80, 50 90, 50 90 C50 90, 45 65, 55 50 C60 40, 50 10, 50 10" fill="#0052cc" />
+                        <!-- Right leaf part (Green) -->
+                        <path d="M50 10 C70 15, 85 35, 80 60 C75 80, 50 90, 50 90 C50 90, 55 65, 45 50 C40 40, 50 10, 50 10" fill="#4caf50" />
+                        <!-- Lightning Bolt Cutout or Overlay (White) -->
+                        <polygon points="55,25 35,55 50,55 45,85 65,50 50,50" fill="#ffffff" />
+                    </svg>
+                    <span class="logo-text">ULTRA ENERGY</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#ventas">Ventas</a></li>
+                    <li><a href="#mantenimiento">Mantenimiento</a></li>
+                    <li><a href="#reparaciones">Reparaciones</a></li>
+                </ul>
+            </nav>
+            
+            <a href="#contacto" class="btn btn-primary btn-contact-header">Contacto</a>
+            
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <!-- Note: We use the copied asset from the generator -->
+        <div class="hero-bg" style="background-image: url('assets/hero_bg.png');"></div>
+        <div class="container hero-content">
+            <div class="hero-text-box">
+                <h1 class="hero-title">En Ultra Energy, entendemos que la <span class="highlight-yellow">energía no puede detenerse</span>.</h1>
+                <p class="hero-subtitle">Con más de 40 años de trayectoria ininterrumpida, nos hemos consolidado como referentes en la venta, mantenimiento y reparación de grupos electrógenos. No solo vendemos equipos de última generación; ofrecemos el respaldo técnico de expertos que conocen cada componente a la perfección.</p>
+                <div class="hero-actions">
+                    <a href="#contacto" class="btn btn-primary btn-large">Cotizar Servicio</a>
+                    <a href="#servicios" class="btn btn-secondary btn-large">Ver Soluciones</a>
+                </div>
+            </div>
+            
+            <div class="trust-badge">
+                <div class="badge-icon">
+                    <i class="ph-fill ph-shield-check"></i>
+                </div>
+                <div class="badge-text">
+                    <span class="badge-title">40 años no se improvisan.</span>
+                    <span class="badge-desc">Más de 10,000 hs de servicio al año.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-quick" id="servicios">
+        <div class="container">
+            <div class="service-cards">
+                <!-- Venta -->
+                <a href="#ventas" class="service-card">
+                    <div class="service-icon-wrapper sales-icon">
+                        <i class="ph ph-package"></i>
+                    </div>
+                    <h3 class="service-card-title">Venta</h3>
+                    <p>Equipos de última generación para todas las potencias.</p>
+                    <span class="service-link">Saber más <i class="ph ph-arrow-right"></i></span>
+                </a>
+                <!-- Mantenimiento -->
+                <a href="#mantenimiento" class="service-card">
+                    <div class="service-icon-wrapper maint-icon">
+                        <i class="ph ph-wrench"></i>
+                    </div>
+                    <h3 class="service-card-title">Mantenimiento</h3>
+                    <p>Planes preventivos para garantizar el arranque siempre.</p>
+                    <span class="service-link">Saber más <i class="ph ph-arrow-right"></i></span>
+                </a>
+                <!-- Reparación -->
+                <a href="#reparaciones" class="service-card">
+                    <div class="service-icon-wrapper repair-icon">
+                        <i class="ph ph-fire"></i>
+                    </div>
+                    <h3 class="service-card-title">Reparación</h3>
+                    <p>Servicio técnico especializado en fallas críticas.</p>
+                    <span class="service-link">Saber más <i class="ph ph-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Venta Detail -->
+    <section class="section-detail bg-light" id="ventas">
+        <div class="container section-grid">
+            <div class="section-content">
+                <div class="section-subtitle"><i class="ph-fill ph-package"></i> División Ventas</div>
+                <h2 class="section-title">Equipos de Última Generación: <span class="highlight-orange">Potencia que Inspira Confianza.</span></h2>
+                <p class="section-desc">No solo vendemos grupos electrógenos; entregamos soluciones energéticas a medida. En Ultra Energy, seleccionamos las mejores marcas y tecnologías del mercado para que tu inversión esté protegida desde el primer minuto.</p>
+                
+                <ul class="feature-list">
+                    <li>
+                        <i class="ph-fill ph-check-circle"></i>
+                        <div>
+                            <strong>Asesoramiento Técnico Personalizado:</strong>
+                            <span>Analizamos tu consumo real para que no compres de más ni de menos.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-check-circle"></i>
+                        <div>
+                            <strong>Entrega "Llave en Mano":</strong>
+                            <span>Nos encargamos de la configuración inicial para que el equipo esté listo para actuar.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-check-circle"></i>
+                        <div>
+                            <strong>Garantía de Respaldo:</strong>
+                            <span>Al comprar con nosotros, accedes directamente a nuestro equipo de service oficial.</span>
+                        </div>
+                    </li>
+                </ul>
+                <a href="#contacto" class="btn btn-primary mt-4">Quiero asesoramiento para mi compra</a>
+            </div>
+            <div class="section-image-wrapper">
+                <div class="image-placeholder image-sales"></div>
+                <!-- Optional graphic shapes here -->
+                <div class="bg-shape shape-blue"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mantenimiento & Reparación Detail -->
+    <section class="section-detail bg-dark text-white" id="mantenimiento">
+        <div class="container section-grid reverse">
+            <div class="section-content">
+                <div class="section-subtitle color-yellow"><i class="ph-fill ph-wrench"></i> Servicio Técnico y Mantenimiento</div>
+                <h2 class="section-title">Que la falta de energía nunca te tome por <span class="highlight-yellow">sorpresa.</span></h2>
+                <p class="section-desc text-gray">Un grupo electrógeno es como un seguro: esperas no usarlo, pero cuando lo necesitas, debe funcionar. Con 40 años de experiencia, sabemos exactamente qué piezas fallan y cómo evitarlo.</p>
+                
+                <ul class="feature-list dark-mode-list">
+                    <li>
+                        <i class="ph-fill ph-calendar-check color-yellow"></i>
+                        <div>
+                            <strong>Planes de Mantenimiento Programado:</strong>
+                            <span>Visitas técnicas periódicas para verificar niveles, baterías y filtros.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-lightning color-yellow"></i>
+                        <div>
+                            <strong>Pruebas de Arranque en Carga:</strong>
+                            <span>Simulamos cortes reales para asegurar que el sistema responda bajo presión.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-shield-chevron color-yellow"></i>
+                        <div>
+                            <strong>Repuestos Originales:</strong>
+                            <span>Solo utilizamos componentes certificados para prolongar la vida útil de tu motor.</span>
+                        </div>
+                    </li>
+                    <li id="reparaciones">
+                        <i class="ph-fill ph-warning-circle color-orange"></i>
+                        <div>
+                            <strong>Atención de Emergencias (Reparación):</strong>
+                            <span>Prioridad absoluta para nuestros clientes con abono de mantenimiento en fallas críticas.</span>
+                        </div>
+                    </li>
+                </ul>
+                <a href="#contacto" class="btn btn-yellow mt-4">Solicitar presupuesto de mantenimiento</a>
+            </div>
+            <div class="section-image-wrapper">
+                <div class="image-placeholder image-maintenance"></div>
+                <div class="bg-shape shape-green"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact forms -->
+    <footer class="footer" id="contacto">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-brand">
+                    <div class="logo">
+                        <!-- Reuse SVG or use simple text for footer -->
+                        <span class="logo-text text-white">ULTRA ENERGY</span>
+                    </div>
+                    <p class="footer-desc">Soluciones integrales en grupos electrógenos. Confianza, respaldo y 40 años de trayectoria garantizando energía ininterrumpida para industrias y comercios.</p>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-title">Contacto</h3>
+                    <ul class="contact-links">
+                        <li>
+                            <a href="https://wa.me/5491166390560" target="_blank" class="contact-card whatsapp">
+                                <div class="contact-icon"><i class="ph-fill ph-whatsapp-logo"></i></div>
+                                <div class="contact-info">
+                                    <span class="info-label">WhatsApp</span>
+                                    <span class="info-value">11 6639-0560</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:generadoresultraenergy@gmail.com" class="contact-card email">
+                                <div class="contact-icon"><i class="ph-fill ph-envelope-simple"></i></div>
+                                <div class="contact-info">
+                                    <span class="info-label">Email</span>
+                                    <span class="info-value">generadoresultraenergy@gmail.com</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://instagram.com/Ult_raEnergy" target="_blank" class="contact-card instagram">
+                                <div class="contact-icon"><i class="ph-fill ph-instagram-logo"></i></div>
+                                <div class="contact-info">
+                                    <span class="info-label">Instagram</span>
+                                    <span class="info-value">@Ult_raEnergy</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <div class="contact-card location">
+                                <div class="contact-icon"><i class="ph-fill ph-map-pin"></i></div>
+                                <div class="contact-info">
+                                    <span class="info-label">Ubicación</span>
+                                    <span class="info-value">Buenos Aires, Argentina</span>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ultra Energy. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
